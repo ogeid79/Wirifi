@@ -1,2 +1,2 @@
-# Wifiri
+# Wirifi
 Wirifi app for Android
